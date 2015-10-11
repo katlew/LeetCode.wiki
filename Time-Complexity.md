@@ -7,11 +7,12 @@
 
 #### Input
 * rate of growth of time
-
 * Define a model machine
  * single processor
  * 32 bit
  * sequential execution
  * 1 unit time for arithmetical & logical operations
  * 1 unit of time for assignment of variable and return
+
+* time with respect to input
 
