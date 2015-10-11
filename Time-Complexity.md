@@ -15,5 +15,6 @@
  * 1 unit of time for assignment of variable and return
 
 * time with respect to input
+* Big O - asymptotic notation
 
 ![](http://s6.postimg.org/s6rznauoh/Screen_Shot_2015_10_11_at_19_41_13.png)
