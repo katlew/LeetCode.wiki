@@ -16,3 +16,4 @@
 
 * time with respect to input
 
+![](http://s6.postimg.org/s6rznauoh/Screen_Shot_2015_10_11_at_19_41_13.png)
