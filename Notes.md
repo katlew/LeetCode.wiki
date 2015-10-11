@@ -6,5 +6,5 @@ for( 2 - sqrt(n) )
 
 #####  % num = divide is itself and not 0
 ```py
-(1+(num-1) % divide)
+((num-1) % divide) + 1
 ```
