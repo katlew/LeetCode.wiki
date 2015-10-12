@@ -45,4 +45,4 @@ O(g(n)) = {
 * f(n) bound by functions
 ![](http://s6.postimg.org/pdys39uc1/Screen_Shot_2015_10_11_at_19_59_44.png)
 
-```
+* Space complexity is a measure of how efficient your code is in terms of memory used.
