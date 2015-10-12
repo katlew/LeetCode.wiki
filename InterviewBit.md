@@ -75,3 +75,4 @@ T(N) = 2 * T(N/2) + constant
 
 ## Level 2 - Arrays
 ![](http://s6.postimg.org/b8sz1glap/Screen_Shot_2015_10_11_at_20_39_18.png)
+![](http://s6.postimg.org/6bfegcjbl/Screen_Shot_2015_10_11_at_20_43_10.png)
