@@ -1,3 +1,5 @@
+## Level 1 - Time Complexity
+
 ### How to analyze Time Complexity
 * Running time depends on
  1. Single vs. Multiprocessor
@@ -70,3 +72,6 @@ T(N) = 2 * T(N/2) + constant
      = N + constant 
      = O(N)
 ```
+
+## Level 2 - Arrays
+![](http://s6.postimg.org/b8sz1glap/Screen_Shot_2015_10_11_at_20_39_18.png)
