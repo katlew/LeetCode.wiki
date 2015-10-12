@@ -56,3 +56,17 @@ O(g(n)) = {
 * Space complexity is a measure of how efficient your code is in terms of memory used.
 * Notice that in every iteration, i goes to i / 2
 * after x iterations, i will be N / 2^x
+
+```
+return searchNumOccurrence(V, k, start, mid - 1) + 1 + searchNumOccurrence(V, k, mid + 1, end);
+```
+
+```
+T(N) = 2 * T(N/2) + constant
+     = 4 * T(N/4) + constant     ( 2 * constant = another constant ) 
+     = 8 * T(N/8) + constant 
+     ...
+     = N * T(N/N) + constant 
+     = N + constant 
+     = O(N)
+```
