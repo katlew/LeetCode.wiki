@@ -45,4 +45,14 @@ O(g(n)) = {
 * f(n) bound by functions
 ![](http://s6.postimg.org/pdys39uc1/Screen_Shot_2015_10_11_at_19_59_44.png)
 
+```
+        int a = 0, i = N;
+        while (i > 0) {
+            a += i;
+            i /= 2;
+        }
+```
+
 * Space complexity is a measure of how efficient your code is in terms of memory used.
+* Notice that in every iteration, i goes to i / 2
+* after x iterations, i will be N / 2^x
