@@ -8,3 +8,6 @@ for( 2 - sqrt(n) )
 ```py
 ((num-1) % divide) + 1
 ```
+
+|  | Combination | Permutation | 
+| Order Matters | No | Yes |
