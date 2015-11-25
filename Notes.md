@@ -10,4 +10,5 @@ for( 2 - sqrt(n) )
 ```
 
 |  | Combination | Permutation | 
+|---|---|---
 | Order Matters | No | Yes |
