@@ -12,3 +12,8 @@ for( 2 - sqrt(n) )
 |  | Combination | Permutation | 
 |---|---|---
 | Order Matters | No | Yes |
+
+### Big O
+* Recursion - O(branches ^ depth)
+
+> 2 branches per call, go as deep as N - O(2^N)
