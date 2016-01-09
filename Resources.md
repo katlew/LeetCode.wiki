@@ -5,3 +5,6 @@
 
 #### Problem references
 * [permutations of a string](http://www.geeksforgeeks.org/write-a-c-program-to-print-all-permutations-of-a-given-string/)
+
+#### Sorting
+* [External sorting ex](http://faculty.simpson.edu/lydia.sinapova/www/cmsc250/LN250_Weiss/L17-ExternalSortEX1.htm)
