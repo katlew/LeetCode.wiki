@@ -1,4 +1,4 @@
-### Get Digit from Int
+#### Get Digit from Int
 ```
 617
 617 % 10 = 7
@@ -10,6 +10,8 @@
 6 % 10 = 6
 6 / 10 = 0
 ```
+#### Length of Digit
+```int length = (int)(Math.log10(n)+1);```
 ##### isPrime
 ```py
 for( 2 - sqrt(n) )
