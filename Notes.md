@@ -11,8 +11,8 @@
 6 / 10 = 0
 ```
 #### Length of Digit
-```java
-int length = (int)(Math.log10(n)+1);
+```py
+digits = int(math.log10(n))+1
 ```
 ##### isPrime
 ```py
