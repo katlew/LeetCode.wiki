@@ -42,6 +42,7 @@ for( 2 - sqrt(n) )
 # OS
 * registers, special purpose registers (cache)
 * processor -> cache -> main memory
+
 * Endianness
 
 > refers to the order of the bytes
