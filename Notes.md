@@ -40,6 +40,8 @@ for( 2 - sqrt(n) )
 > 2 branches per call, go as deep as N - O(2^N)
 
 # OS
+* registers, special purpose registers (cache)
+* processor -> cache -> main memory
 * Endianness
 
 > refers to the order of the bytes
