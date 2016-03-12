@@ -43,6 +43,11 @@ for( 2 - sqrt(n) )
 * registers, special purpose registers (cache)
 * processor -> cache -> main memory
 
+* Direct Memory Access
+
+> Hardware mechanism
+ * I / O device transfers large block of data to / from memory without using the processor
+
 * Endianness
 
 > refers to the order of the bytes
