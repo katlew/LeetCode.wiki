@@ -38,3 +38,10 @@ for( 2 - sqrt(n) )
 * Recursion - O(branches ^ depth)
 
 > 2 branches per call, go as deep as N - O(2^N)
+
+# OS
+* Endianness
+
+> refers to the order of the bytes
+ * Little Endian stores least-significant byte at lowest address (microprocessors)
+ * Big Endian stores most-significant byte at lowest address (network byte-order)
