@@ -48,6 +48,23 @@ for( 2 - sqrt(n) )
 > Hardware mechanism
  * I / O device transfers large block of data to / from memory without using the processor
 
+######Components of third generation computer
+* Processor, Main memory
+* I / O Devices
+ * Accessed over bus
+ * Operate concurrently with processor
+ * Can be memory-mapped or port-mapped
+ * Can use DMA
+ * Employ interrupts
+
+* Interrupt mechanism
+ * Informs processor when I / O completes
+ * Permits asynchronous device operation
+
+* C uses four memory areas: text, data, bss, and stack segments
+ * Multiple concurrent computations
+ * Can share text, data, and bss
+ * Cannot share stack
 ######Endianness
 
 > refers to the order of the bytes
