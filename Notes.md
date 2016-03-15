@@ -15,6 +15,14 @@ total = 60 + 1
 61 * 10 = 610
 total = 610 + 7
 ```
+
+```Java
+// String to num
+while(i < s.length() && s.charAt(i) >= '0' && s.charAt(i) <= '9'){
+	num = 10 * num + (s.charAt(i)-'0');
+	++i;
+}
+```
 #### Length of Digit
 ```py
 digits = int(math.log10(n))+1
