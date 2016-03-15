@@ -1,3 +1,7 @@
+### OS
+#### Multithreading vs. Multiprocessing
+* [Pros & Cons](http://blogs.datalogics.com/2013/09/25/threads-vs-processes-for-program-parallelization/)
+
 ### Python
 
 ##### Dictionaries
