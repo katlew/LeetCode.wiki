@@ -51,7 +51,22 @@ for( 2 - sqrt(n) )
 * registers, special purpose registers (cache)
 * processor -> cache -> main memory
 
-######Direct Memory Access
+* Process manager uses memory manager to allocate space for process
+* Memory manager uses device manager to page or swap to disk
+* Device manager uses process manager to block and restart processes when they request
+
+##### Low Level Memory Manager
+* Manages memory within kernel address space
+* Allocates address spaces for processes
+* Treats memory as a single, exhaustible resource
+* Positioned in the hierarchy below process manager
+
+##### High-level memory manager
+
+* Manages pages within address space
+* Positioned in the hierarchy above device manager
+* Divides memory into abstract resources
+###### Direct Memory Access
 
 > Hardware mechanism
  * I / O device transfers large block of data to / from memory without using the processor
