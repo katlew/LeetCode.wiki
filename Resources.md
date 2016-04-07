@@ -12,3 +12,4 @@
 
 #### Sorting
 * [External sorting ex](http://faculty.simpson.edu/lydia.sinapova/www/cmsc250/LN250_Weiss/L17-ExternalSortEX1.htm)
+* [Quicksort] (https://www.youtube.com/watch?v=2DK8qMHhqkE)
