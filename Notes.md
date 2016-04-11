@@ -44,7 +44,8 @@ for( 2 - sqrt(n) )
 
 ### Big O
 * Recursion - O(branches ^ depth)
-
+* O(n!) isn't equivalent to O(n^n). It is asymptotically less than O(n^n).
+* O(log(n!)) is equal to O(n log(n)). 
 > 2 branches per call, go as deep as N - O(2^N)
 
 # OS
