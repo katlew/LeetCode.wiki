@@ -67,6 +67,7 @@ for( 2 - sqrt(n) )
 * Manages pages within address space
 * Positioned in the hierarchy above device manager
 * Divides memory into abstract resources
+
 ###### Direct Memory Access
 
 > Hardware mechanism
