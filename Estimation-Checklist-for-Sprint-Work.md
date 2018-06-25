@@ -6,17 +6,21 @@
 * Technical Design
 * Design Review
 * Design Feedback
-* ***
+***
 * Data Preparation
+* > Do we need to backfill data or massage existing data. 
+
 * Implementation
 * Debugging
 * Integration
-* ***
+***
 * Regression Tests
 * Unit Testing
 * Integration Testing
+* > Mail partner to determine timeline for integration testing to figure out schedule and “when it can be done”.
+
 * End to End Testing
-* ***
+***
 * Monitoring
 * Business Metrics
 * Engineering Metrics
@@ -24,12 +28,13 @@
 * ***
 * PR
 * PR Feedback
+* Merge Conflicts
 * Deployment to PPE
 * Testing in PPE
+* Customer/partner early feedback
 * Deployment to Production
 * Smoke Test in PROD
+* Update Steps to Runbook
 
 * If Needed: Postmortems
-
-
 
